@@ -1,3 +1,3 @@
 Design goes here
-![flowChart](images/flowChart.png)
+![flowChart](/images/flowChart.png)
 
