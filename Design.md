@@ -1,3 +1,2 @@
 Design goes here
-![flowChart](/images/flowChart.png)
-
+![flowChart](https://user-images.githubusercontent.com/images/flowChart.png)
