@@ -1,2 +1,1 @@
-UX Flow
-![](file:///Users/titapapunne/Desktop/Screen%20Shot%202020-09-23%20at%208.05.56%20PM.png)
+Welcome to the MoreThanWords wiki!
