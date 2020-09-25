@@ -1,2 +1,2 @@
 Design goes here
-[images/homePodOutcomesScreen.png]
+[[images/homePodOutcomesScreen.png]]
