@@ -1,2 +1,3 @@
 Design goes here
-[[/images/homePodOutcomesScreen.png]]
+![flowChart](images/flowChart.png)
+
