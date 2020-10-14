@@ -4,4 +4,4 @@
 ![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
 
 ## 201014_Login Page
-(https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_Initial.png)
+!(https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_Initial.png)
