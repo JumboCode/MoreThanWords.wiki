@@ -1,8 +1,5 @@
 # Youth Mobile App User Experience
 
-## Initial Home Screen, Pod Screen, & Outcomes Screen
-![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
-
 ## 201014_Login Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_Initial.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_withInput.png" width="225" height="487.2" margin="10">
@@ -24,3 +21,6 @@ Colors may change.
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_PopUp.png" width="225" height="487.2" margin="10">
 <br>
 Colors may change.
+
+## Initial Home Screen, Pod Screen, & Outcomes Screen
+![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
