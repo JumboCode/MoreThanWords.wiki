@@ -22,5 +22,15 @@ Colors may change.
 <br>
 Colors may change.
 
+## 201025_Color Palette
+
+Default Background.     FFFFFF.     : 255, 255, 255 <br>
+Login Bar.              FF4646.     : 255, 70, 70 <br>
+Text Bar.               ECECEC(50%) : 236, 236, 236 (50%) <br>
+
+Default     Text.       3F3F3F.     : 63, 63, 63 <br>
+User Input  Text.       858585.     : 133, 133, 133 <br>
+Placeholder Text.       C4C4C4.     : 196, 196, 196 <br>
+
 ## Initial Home Screen, Pod Screen, & Outcomes Screen
 ![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
