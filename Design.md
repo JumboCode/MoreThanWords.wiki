@@ -23,7 +23,7 @@ Colors may change.
 Colors may change.
 
 ## 201025_Color Palette
-
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/MTW_colorPalette.png" width="225" height="487.2" margin="10"> <br>
 Default Background.     FFFFFF.     : 255, 255, 255 <br>
 Login Bar.              FF4646.     : 255, 70, 70 <br>
 Text Bar.               ECECEC(50%) : 236, 236, 236 (50%) <br>
