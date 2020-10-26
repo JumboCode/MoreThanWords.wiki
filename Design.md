@@ -23,14 +23,9 @@ Colors may change.
 Colors may change.
 
 ## 201025_Color Palette
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/MTW_colorPalette.png" margin="10"> <br>
-Default Background.     FFFFFF.     : 255, 255, 255 <br>
-Login Bar.              FF4646.     : 255, 70, 70 <br>
-Text Bar.               ECECEC(50%) : 236, 236, 236 (50%) <br>
-
-Default     Text.       3F3F3F.     : 63, 63, 63 <br>
-User Input  Text.       858585.     : 133, 133, 133 <br>
-Placeholder Text.       C4C4C4.     : 196, 196, 196 <br>
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/MTW_ColorPalette.png" margin="10" width="400" height="400">
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/used_ColorPalette.png" margin="10" width="400" height="400"> <br>
+On the left are the colors provided by MTW. On the right are the colors that I am actually using in the designs (colors may change).
 
 ## Initial Home Screen, Pod Screen, & Outcomes Screen
 ![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
