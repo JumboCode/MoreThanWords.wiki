@@ -1,5 +1,27 @@
 # Youth Mobile App User Experience
 
+## 201028_Size Standard(iPhone11)
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/LoginPage.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/SignUpPage.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
+<br>
+The numbers may change as we progress, so no need to be super accurate with the sizes. <br>
+Font used: Roboto (https://fonts.google.com/specimen/Roboto)
+
+## 201025_Color Palette
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/MTW_ColorPalette.png" margin="10" width="400" height="400">
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/used_ColorPalette.png" margin="10" width="400" height="400"> <br>
+On the left are the colors provided by MTW. On the right are the colors that I am actually using in the designs (colors may change).
+
+## 201021_SignUp Page
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_Initial.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_Complete.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_WrongEmail.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_WrongPasscode.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_PopUp.png" width="225" height="487.2" margin="10">
+<br>
+Colors may change.
+
 ## 201014_Login Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_Initial.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_withInput.png" width="225" height="487.2" margin="10">
@@ -11,21 +33,6 @@ Colors may change.
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/outcomes/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/outcomes/Youth_Outcomes_grayText.png" width="225" height="487.2" margin="10"> <br>
 Colors may change.
-
-
-## 201021_SignUp Page
-<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_Initial.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_Complete.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_WrongEmail.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_WrongPasscode.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_PopUp.png" width="225" height="487.2" margin="10">
-<br>
-Colors may change.
-
-## 201025_Color Palette
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/MTW_ColorPalette.png" margin="10" width="400" height="400">
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/used_ColorPalette.png" margin="10" width="400" height="400"> <br>
-On the left are the colors provided by MTW. On the right are the colors that I am actually using in the designs (colors may change).
 
 ## Initial Home Screen, Pod Screen, & Outcomes Screen
 ![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
