@@ -6,7 +6,7 @@
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
 <br>
 The numbers will change as we progress, so no need to be super accurate with the sizes. <br>
-More importantly, we need responsive bars and sizes. The current frame is iPhone11 (375x812). The design will <b>NOT</b> look attractive if we use the same size values and launch the app on different devices such as iPhone SE, Android, or iPad. Therefore, we eventually want the bars and fonts to shrink sizes in response to the device size. <br>
+More importantly, we need responsive sizes. The current frame is iPhone11 (375x812). The design will <b>NOT</b> look attractive if we use the same size values and launch the app on different devices such as iPhone SE, Android, or iPad. Therefore, we eventually want the bars and fonts to shrink sizes in response to the device size. <br>
 Font used: Roboto (https://fonts.google.com/specimen/Roboto)
 
 ## 201025_Color Palette
