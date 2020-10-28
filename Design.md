@@ -1,6 +1,6 @@
 # Youth Mobile App User Experience
 
-## 201028_Size Standard(iPhone11)
+## 201028_Size Standard(iPhone11:375x812)
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/LoginPage.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/SignUpPage.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
