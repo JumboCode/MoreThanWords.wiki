@@ -1,6 +1,10 @@
 # Youth Mobile App User Experience
 
 ## 201028_Size Standard(iPhone11:375x812)
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/login/LoginPage_withInput.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_WrongEmail.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/outcomes/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
+<br>
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/LoginPage.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/SignUpPage.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
