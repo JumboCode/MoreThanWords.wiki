@@ -1,5 +1,10 @@
 # Youth Mobile App User Experience
 
+## 201108_FocusArea Page
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/Youth_Pods_D1_2%20(1).png" width="225" height="487.2" margin="10">
+<br>
+Colors ang sizes may change.
+
 ## 201106_PodSelection Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/pods/Youth_Pods_D1_2.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/pods/Youth_Pods_D1_1.png" width="225" height="487.2" margin="10">
