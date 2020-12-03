@@ -6,7 +6,7 @@
 <br>
 New page: FocusGoals, where the list of "starred" tasks appear in a separate page. <br>
 Notice the new bottom left icon. When clicked, it redirects the user to the previous Pods page. <br>
-The user can is directed to the FocusGoals page by clicking the bottom left icon on their Pods page. <br>
+The user can be directed to the FocusGoals page by clicking the bottom left icon on their Pods page. <br>
 Colors ang sizes may change.
 
 ## 201108_FocusArea Page
