@@ -7,6 +7,7 @@
 New page: FocusGoals, where the list of "starred" tasks appear in a separate page. <br>
 Notice the new bottom left icon. When clicked, it redirects the user to the previous Pods page. <br>
 The user can be directed to the FocusGoals page by clicking the bottom left icon on their Pods page. <br>
+Feature: 1. the user can 'unstar' the task, and the task disappears from the page; 2. the user can check off the task, and the task is flagge to be 'Completed' + checkbox checked;
 Colors ang sizes may change.
 
 ## 201108_FocusArea Page
