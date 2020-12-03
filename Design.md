@@ -1,6 +1,6 @@
 # Youth Mobile App User Experience
 
-## 201108_FocusGoals Page
+## 201202_FocusGoals Page
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_initial.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_expanded.png" width="225" height="487.2" margin="10">
 <br>
