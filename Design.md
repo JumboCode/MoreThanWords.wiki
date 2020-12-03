@@ -1,7 +1,16 @@
 # Youth Mobile App User Experience
 
+## 201108_FocusGoals Page
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_initial.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_expanded.png" width="225" height="487.2" margin="10">
+<br>
+New page: FocusGoals, where the list of "starred" tasks appear in a separate page. <br>
+Notice the new bottom left icon. When clicked, it redirects the user to the previous Pods page. <br>
+The user can is directed to the FocusGoals page by clicking the bottom left icon on their Pods page. <br>
+Colors ang sizes may change.
+
 ## 201108_FocusArea Page
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/Youth_Pods_D1_2%20(1).png" width="225" height="487.2" margin="10">
+<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/selection/Seletion_initial.png" width="225" height="487.2" margin="10">
 <br>
 Colors ang sizes may change.
 
