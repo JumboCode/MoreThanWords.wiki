@@ -1,8 +1,8 @@
 # Youth Mobile App User Experience
 
 ## 201202_FocusGoals Page
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_initial.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_expanded.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_initial.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_expanded.png" width="225" height="487.2" margin="10">
 <br>
 New page: FocusGoals, where the list of "starred" tasks appear in a separate page. <br>
 Notice the new bottom left icon. When clicked, it redirects the user to the previous Pods page. <br>
@@ -11,7 +11,7 @@ Feature: 1. the user can 'unstar' the task, and the task disappears from the pag
 Colors ang sizes may change.
 
 ## 201108_FocusArea Page
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/selection/Seletion_initial.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Seletion_initial.png" width="225" height="487.2" margin="10">
 <br>
 Colors ang sizes may change.
 
@@ -29,17 +29,17 @@ Colors ang sizes may change.
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-11/images/signup/SignUpPage_WrongEmail.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/mtw-desgin1/images/outcomes/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
 <br>
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/LoginPage.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/SignUpPage.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/sizeStandard/LoginPage.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/sizeStandard/SignUpPage.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
 <br>
 The numbers will change as we progress, so no need to be super accurate with the sizes. <br>
 Yet, more importantly, we want to have responsive sizes and spacing. The current frame is iPhone11 (375x812). The design will <b>NOT</b> look attractive if we use the same size values(currently set for iPhone11) and launch the app on smaller devices such as iPhone SE, Android, or iPad. Therefore, we eventually want some of the objects to shrink sizes and space out in response to the device size. <br>
 Font used: Roboto (https://fonts.google.com/specimen/Roboto)
 
 ## 201025_Color Palette
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/MTW_ColorPalette.png" margin="10" width="400" height="400">
-<img src="https://github.com/ypark12/MoreThanWords/blob/staging/images/used_ColorPalette.png" margin="10" width="400" height="400"> <br>
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/MTW_ColorPalette.png" margin="10" width="400" height="400">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/used_ColorPalette.png" margin="10" width="400" height="400"> <br>
 On the left are the colors provided by MTW. On the right are the colors that I am actually using in the designs (colors may change).
 
 ## 201021_SignUp Page
