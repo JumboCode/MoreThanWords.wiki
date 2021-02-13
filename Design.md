@@ -22,12 +22,8 @@ Colors ang sizes may change.
 Colors ang sizes may change.
 
 ## 201028_Size Standard(iPhone11:375x812)
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/login/LoginPage_withInput.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/signup/SignUpPage_WrongEmail.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/outcomes/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
 <br>
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/sizeStandard/LoginPage.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/sizeStandard/SignUpPage.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/sizeStandard/Youth_OutcomesPage.png" width="225" height="487.2" margin="10">
 <br>
 The numbers will change as we progress, so no need to be super accurate with the sizes. <br>
@@ -38,21 +34,6 @@ Font used: Roboto (https://fonts.google.com/specimen/Roboto)
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/MTW_ColorPalette.png" margin="10" width="400" height="400">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/used_ColorPalette.png" margin="10" width="400" height="400"> <br>
 On the left are the colors provided by MTW. On the right are the colors that I am actually using in the designs (colors may change).
-
-## 201021_SignUp Page
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/signup/SignUpPage_Initial.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/signup/SignUpPage_Complete.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/signup/SignUpPage_WrongEmail.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/signup/SignUpPage_WrongPasscode.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/signup/SignUpPage_PopUp.png" width="225" height="487.2" margin="10">
-<br>
-Colors may change.
-
-## 201014_Login Page
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/login/LoginPage_Initial.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/login/LoginPage_withInput.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/login/LoginPage_IncorrectPW.png" width="225" height="487.2" margin="10"> <br>
-Colors may change.
 
 ## 201014_Outcomes Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/outcomes/Youth_Ouctomes_initial.png" width="225" height="487.2" margin="10">
