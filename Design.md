@@ -10,14 +10,11 @@ The user can be directed to the FocusGoals page by clicking the bottom left icon
 Feature: 1. the user can 'unstar' the task, and the task disappears from the page; 2. the user can check off the task, and the task is flagge to be 'Completed' + checkbox checked;
 Colors ang sizes may change.
 
-## 201108_FocusArea Page
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Seletion_initial.png" width="225" height="487.2" margin="10">
-<br>
-Colors ang sizes may change.
 
 ## 201106_PodSelection Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Pods_D1_1.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Pods_D1_2.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Seletion_initial.png" width="225" height="487.2" margin="10">
 <br>
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Outcomes_grayText.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
