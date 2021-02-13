@@ -17,10 +17,10 @@ Colors ang sizes may change.
 
 ## 201106_PodSelection Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Pods_D1_1.png" width="225" height="487.2" margin="10">
-<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Pods_D1_1.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Pods_D1_2.png" width="225" height="487.2" margin="10">
 <br>
-<img src="https://https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Outcomes_grayText.png" width="225" height="487.2" margin="10">
-<img src="https://https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Outcomes_grayText.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/selection/Youth_Outcomes_expanded.png" width="225" height="487.2" margin="10">
 <br>
 Colors ang sizes may change.
 
