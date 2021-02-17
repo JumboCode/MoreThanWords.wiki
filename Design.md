@@ -1,5 +1,11 @@
 # Youth Mobile App User Experience
 
+## Splash Screen
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/splash_screen.png" width="225" height="487.2" margin="10">
+
+## Landing Screen
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/landing_screen.png" width="225" height="487.2" margin="10">
+
 ## 201202_FocusGoals Page
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_initial.png" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/focusGoals/FocusGoals_expanded.png" width="225" height="487.2" margin="10">
