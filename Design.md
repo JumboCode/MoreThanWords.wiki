@@ -47,5 +47,10 @@ On the left are the colors provided by MTW. On the right are the colors that I a
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/outcomes/Youth_Outcomes_grayText.png" width="225" height="487.2" margin="10"> <br>
 Colors may change.
 
+## Pods That Have Not Been Unlocked
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/podUnreached.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/podUnreachedOutcomesScreen.png" width="225" height="487.2" margin="10">
+
+
 ## Initial Home Screen, Pod Screen, & Outcomes Screen
 ![homePodOutcomesScreen](https://github.com/JumboCode/MoreThanWords/blob/production/images/homePodOutcomesScreen.png)
