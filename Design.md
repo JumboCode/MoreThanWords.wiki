@@ -49,6 +49,8 @@ Colors may change.
 
 ## Pods That Have Not Been Unlocked
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/podUnreached.png" width="225" height="487.2" margin="10">
+<img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/podUnreachedPodsScreen.png
+" width="225" height="487.2" margin="10">
 <img src="https://github.com/JumboCode/MoreThanWords/blob/staging/images/podUnreachedOutcomesScreen.png" width="225" height="487.2" margin="10">
 
 
